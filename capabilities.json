@@ -1,0 +1,51 @@
+{
+  "dataRoles": [
+    { "name": "pipeline_id", "kind": "Grouping", "displayName": "Pipeline ID" },
+    { "name": "pipeline_name", "kind": "Grouping", "displayName": "Pipeline Name" },
+    { "name": "domain", "kind": "Grouping", "displayName": "Domain" },
+    { "name": "sub_domain", "kind": "Grouping", "displayName": "Sub Domain" },
+    { "name": "schedule_id", "kind": "Grouping", "displayName": "Schedule ID" },
+    { "name": "frequency", "kind": "Grouping", "displayName": "Frequency" },
+    { "name": "start_time_utc", "kind": "Grouping", "displayName": "Start Time UTC" },
+    { "name": "estimated_minutes", "kind": "Grouping", "displayName": "Estimated Minutes" },
+    { "name": "end_time_utc", "kind": "Grouping", "displayName": "End Time UTC" },
+    { "name": "source_timezone", "kind": "Grouping", "displayName": "Source Timezone" },
+    { "name": "run_status", "kind": "Grouping", "displayName": "Run Status" },
+    { "name": "schedule_end_date", "kind": "Grouping", "displayName": "Schedule End Date" }
+  ],
+  "dataViewMappings": [
+    {
+      "table": {
+        "rows": {
+          "select": [
+            { "for": { "in": "pipeline_id" } },
+            { "for": { "in": "pipeline_name" } },
+            { "for": { "in": "domain" } },
+            { "for": { "in": "sub_domain" } },
+            { "for": { "in": "schedule_id" } },
+            { "for": { "in": "frequency" } },
+            { "for": { "in": "start_time_utc" } },
+            { "for": { "in": "estimated_minutes" } },
+            { "for": { "in": "end_time_utc" } },
+            { "for": { "in": "source_timezone" } },
+            { "for": { "in": "run_status" } },
+            { "for": { "in": "schedule_end_date" } }
+          ],
+          "dataReductionAlgorithm": {
+            "window": { "count": 30000 }
+          }
+        }
+      }
+    }
+  ],
+  "objects": {
+    "title": {
+      "properties": {
+        "show": {
+          "type": { "bool": true }
+        }
+      }
+    }
+  },
+  "privileges": []
+}

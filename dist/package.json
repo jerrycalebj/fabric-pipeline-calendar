@@ -1,0 +1,17 @@
+{
+		"version": "1.0.0.0",
+		"author": {"name":"Jerry","email":"jerry@example.com"},
+		"resources": [
+			{
+				"resourceId": "rId0",
+				"sourceType": 5,
+				"file": "resources/pipelineCalendar433077F14152429FA20F17ACB8B613FE.pbiviz.json"
+			}
+		],
+		"visual": {"name":"pipelineCalendar","displayName":"Pipeline Schedule Calendar","guid":"pipelineCalendar433077F14152429FA20F17ACB8B613FE","visualClassName":"Visual","version":"1.0.0.0","description":"Calendar view of pipeline schedules","supportUrl":"https://github.com","gitHubUrl":"https://github.com"},
+		"metadata": {
+			"pbivizjson": {
+				"resourceId": "rId0"
+			}
+		}
+	}
